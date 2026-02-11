@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Premium Store | Glassmorphism</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-inner">
+        <h1>Our Product</h1>
+        <div class="header-right">
+            <button id="darkToggle">🌙</button>
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <button id="cartBtn" class="cart-btn">
+                🛒 <span id="cartCount">0</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <div class="filter-bar">
+        <div id="categoryPills" class="category-pills"></div>
+        <select id="sortSelect">
+            <option value="default">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+        </select>
+    </div>
+
+    <div id="productGrid" class="product-grid"></div>
+</main>
+
+<div id="productModal" class="modal hidden">
+    <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <div id="modalBody"></div>
+    </div>
+</div>
+
+<div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+        <span id="closeCart" class="close">&times;</span>
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
